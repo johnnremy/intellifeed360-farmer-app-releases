@@ -1,1 +1,1 @@
-# intellifeed360-farmer-app-releases
+# Public APK downloads for IntelliFeed360
